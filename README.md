@@ -146,11 +146,18 @@ Three communication mini-projects were designed on the STM32F446RE using HAL and
 
 ## Repository structure
 ```
+STM32F446RE-Communication-Lab/
 ├── README.md
 ├── src/
-│   ├── activity1_uart_main_user_code.c
-│   ├── activity2_spi_main_user_code.c
-│   └── activity3_i2c_main_user_code.c
+│   ├── UART_main.c
+│   ├── UART_Lab.ioc
+│   ├── SPI_main.c
+│   ├── SPI_Lab.ioc
+│   ├── I2C_main.c
+│   ├── I2C_Lab.ioc
+│   ├── activity1_uart_main_user_code.c.pdf
+│   ├── activity2_spi_main_user_code.c.pdf
+│   └── activity3_i2c_main_user_code.c.pdf
 └── docs/
     ├── STM32F446RE_Communication_Lab_Report.docx
     └── images/
